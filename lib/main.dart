@@ -11,7 +11,7 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
+  // Update on github and pull the changes in the Vs code
   @override
   Widget build(BuildContext context) {
     return MultiProvider(
